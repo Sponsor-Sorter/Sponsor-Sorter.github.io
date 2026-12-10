@@ -8,5 +8,6 @@
   },
   "input_integrity_sha256": "d649965b0abf219077ec5f48f18476a01f439957f0347a5782511aae5f985d1a",
   "release_tag": "baseline-1c4",
-  "overlays": []
+  "overlays": [],
+  "pipeline": "automatic-pinned-source-v1"
 }
