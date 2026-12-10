@@ -1,10 +1,10 @@
 {
   "site": "root",
   "input": {
-    "kind": "actions",
-    "id": 16364531368,
-    "bytes": 33833098,
-    "sha256": "b0f52818a1df7700bedf14cc38407035fe8d6ffbfdf28fb17296ca1ebab76720"
+    "kind": "release",
+    "tag": "baseline-1c4",
+    "bytes": 33832960,
+    "sha256": "f08120dd74f62fbb6e0ddae21a6233e6726ab303c7ced2d5b39f00130abf5370"
   },
   "input_integrity_sha256": "d649965b0abf219077ec5f48f18476a01f439957f0347a5782511aae5f985d1a",
   "release_tag": "baseline-1c4",
