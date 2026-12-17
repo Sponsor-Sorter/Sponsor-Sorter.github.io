@@ -7,7 +7,224 @@
     "sha256": "f08120dd74f62fbb6e0ddae21a6233e6726ab303c7ced2d5b39f00130abf5370"
   },
   "input_integrity_sha256": "d649965b0abf219077ec5f48f18476a01f439957f0347a5782511aae5f985d1a",
-  "release_tag": "baseline-1c4",
-  "overlays": [],
+  "release_tag": "games-20261217-cee9bb9cf7",
+  "overlays": [
+    {
+      "path": "content/games-catalogue.json",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": "1c4eb02b09a7d450da7fc5ce313920eacc1ecf4a9831636df249276f1b6a8aa9",
+      "bytes": 16313,
+      "sha256": "bf397043fa8a4be5b42c6e8243428ea72ec40f6f602f8641fa50efed26e5f057",
+      "git_blob_sha": "0c9f6440cb613692449ee0d0930c8db64bc30ff2"
+    },
+    {
+      "path": "games-assets/drift-and-bloom-qr.svg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 7846,
+      "sha256": "759043bb3c0b55bf7b15c9520a723a0df8fcdfcaa5c07e41bc9b46d5107b38ca",
+      "git_blob_sha": "c3bd6d1cd2d2cc62ee8843c7b4275b3c404aeb59"
+    },
+    {
+      "path": "games-assets/hollow-crown-qr.svg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 7878,
+      "sha256": "8e5fa6406bf79f85452c41f526f4da30da9fdbd4e7fe46d71612c47f613637d4",
+      "git_blob_sha": "af2bb205ef44fd93015ca9f48f2c1599dfb30b7d"
+    },
+    {
+      "path": "games-assets/orchard-twist-qr.svg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 7448,
+      "sha256": "18c9f2323d7683d1994db4862ffc94bb4d85e1abb898126a2b7fd67a339438af",
+      "git_blob_sha": "18edfdd5e296d4385daf402c5b05de55da835ac5"
+    },
+    {
+      "path": "games-assets/screens/drift-and-bloom-1.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 549405,
+      "sha256": "805c713bca319b6784b690353366d1be1c16386e7f1870b42acc9391ea639ae1",
+      "git_blob_sha": "be03685f45d27e494f0b6531276987f7819a12eb"
+    },
+    {
+      "path": "games-assets/screens/drift-and-bloom-2.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 508752,
+      "sha256": "8dd2beb9b23ff927e4fe0eeb9fe510e2943aac5d43e958a34e02267ed43a33a1",
+      "git_blob_sha": "b08308bcba0d158fc041458d8897f6ee813bda3f"
+    },
+    {
+      "path": "games-assets/screens/drift-and-bloom-3.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 476644,
+      "sha256": "e4927e8d4e28551e02041e991592050e17c14878973ea52e3769835bdc486091",
+      "git_blob_sha": "833e6ba8e1bb06f89100be547660ec5a18105b15"
+    },
+    {
+      "path": "games-assets/screens/drift-and-bloom.png",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 22264,
+      "sha256": "b0824881a5880bb7eeaa96378ecc909e9180958f84537941e8073bc6f9a2bcee",
+      "git_blob_sha": "850e05511610ca57155bf531534a0f637de44478"
+    },
+    {
+      "path": "games-assets/screens/frontlines-1.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 933390,
+      "sha256": "0b668792cfdf2bacb42c6dca07a852fd8fa288746f747e3b9b2627903f92ce6e",
+      "git_blob_sha": "6915f1e4f2e1bd5a0bae7ddee5897fe9ec5437b4"
+    },
+    {
+      "path": "games-assets/screens/frontlines-2.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 982834,
+      "sha256": "b246c12aeb68b3228c5d2a38ef0675a28f95c1cb4b99236fecdf4c31c4d251b4",
+      "git_blob_sha": "5fa41e4a1498d7c253eb5a8c68fe3c2fa5f83d2c"
+    },
+    {
+      "path": "games-assets/screens/frontlines-3.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 859412,
+      "sha256": "6bf2956bddae49de083a4dbc4934444d3e5e9956d1bb64df21c77e77e11fcf11",
+      "git_blob_sha": "9ba982afb44a9c2527b324cbdbc01790756d9ad3"
+    },
+    {
+      "path": "games-assets/screens/hollow-crown-1.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 589313,
+      "sha256": "e34138963b59dd4e3e70244aa5d59023cfb26bb40e185eb46674c478ae56ff42",
+      "git_blob_sha": "fc1370c02f19ab595fca6afdc2dc7a0c378267a9"
+    },
+    {
+      "path": "games-assets/screens/hollow-crown-2.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 546439,
+      "sha256": "99a76d1ec9ac2595bdfb634b165dcdba4dc3d62d771edda652247942f9aea25d",
+      "git_blob_sha": "88721de33c545fe8fad4b194c7d7846827066955"
+    },
+    {
+      "path": "games-assets/screens/hollow-crown-3.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 432385,
+      "sha256": "5a4d5cd52d1efe77c6f76ed504f3ddb2c683285c238c3f75b2d2504268fe9ed2",
+      "git_blob_sha": "4d230e657e045346062a460dcca69cf3341846b9"
+    },
+    {
+      "path": "games-assets/screens/hollow-crown.svg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 245,
+      "sha256": "72df2a2ed6bce199299cb04f59d05d391181e1059f82c0274a51187243795e58",
+      "git_blob_sha": "3667ee7672fd857d07e436319ea11d24db919681"
+    },
+    {
+      "path": "games-assets/screens/meadow-market-littles-1.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 393186,
+      "sha256": "6d5652efdb31c65446c146e52ffbe2ce3bd291880c0d8469739cc3ca561d8053",
+      "git_blob_sha": "11a3c564788b4d5957c04f33341a6e6461d00aa9"
+    },
+    {
+      "path": "games-assets/screens/meadow-market-littles-2.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 432366,
+      "sha256": "e7c8ecabc02eb3815abdc057afce2e8b3662ffc0f6ade327d70e8f15e662bf51",
+      "git_blob_sha": "1b2fe83b3fdabf59e78ed6fbaceec0ceae9ee63f"
+    },
+    {
+      "path": "games-assets/screens/meadow-market-littles-3.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 348141,
+      "sha256": "424b961ca5566e742e5bbf6083806cce7694b9db8fe64301bbb70217a50db1cc",
+      "git_blob_sha": "cfda0cadbd2f01215c5c70afe3ffdc6011696df5"
+    },
+    {
+      "path": "games-assets/screens/meadow-markets-1.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 810395,
+      "sha256": "6c29b7ca555a8c00c165bb47c87e9d734857bbc8cf59bf0520cee9910a544bd1",
+      "git_blob_sha": "12c5e65955e0322b2e1bc5d48249a8d4893206c2"
+    },
+    {
+      "path": "games-assets/screens/meadow-markets-2.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 627309,
+      "sha256": "3494bb542233c8d0fce5c8de570e1be394b066af8039aaa709421c94e27cf4bb",
+      "git_blob_sha": "1e3286f1409dc59d2dd283f164c3a5f8260e0945"
+    },
+    {
+      "path": "games-assets/screens/orchard-twist-1.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 922184,
+      "sha256": "9c2c729d60f506461081f2a61603a15f2fb5bb490900f2a35614f81606e6fb46",
+      "git_blob_sha": "020d0b97c0d888e0527917b76a71cd6ab01c3337"
+    },
+    {
+      "path": "games-assets/screens/orchard-twist-2.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 771386,
+      "sha256": "1b7fbed53e9cb3c9f9ff6552572d3b6692b02edafcaeff8901266b6fb76a98be",
+      "git_blob_sha": "5e115862c9950ed088cec5cda2ae104eb44949bb"
+    },
+    {
+      "path": "games-assets/screens/orchard-twist-3.jpg",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 778786,
+      "sha256": "87ab3d2b39164aa3b2d24cf112f8ef66a69777a5eed78f238b9674e9d0df340a",
+      "git_blob_sha": "b0d0d4940168cab246fed2cc2fbc669d22c7f758"
+    },
+    {
+      "path": "games-assets/screens/orchard-twist.png",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 198315,
+      "sha256": "32fb86a8b5858f0b7d8d356d4f296baa6c6adec37aabe7e2c8bbc3e4692214e9",
+      "git_blob_sha": "4bb2a28720bfcc4b5ce42744a7474ec7cc7cc9ad"
+    },
+    {
+      "path": "games-catalogue.css",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": "027167aa6cc6ebe75e8cc50d9d53ec0d4f2b15306be1855971913b80e88b2896",
+      "bytes": 8079,
+      "sha256": "6f290fc6b51ba14caa19b5159bf4a86137b4b0d72548ecb3bcaafff16bdd8e21",
+      "git_blob_sha": "0ce5d366780b466ecb407342b5f8eba5ed607d70"
+    },
+    {
+      "path": "games.html",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": "ce9c16ad22006f779d5a3cdc3399468615b0ddf8963757e98fe1891cdb94d9df",
+      "bytes": 28138,
+      "sha256": "36de035ae7cad2a4d783f0d8ed94cae8907858b699738eb489adc78664629539",
+      "git_blob_sha": "cc0462f8cf1f0f9d7a34775be26318a14b0a8729"
+    },
+    {
+      "path": "js/gameGallery.mjs",
+      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "old_sha256": null,
+      "bytes": 3496,
+      "sha256": "285f1fbda6feadcbc219f698019f80869804249d11b3c37b1477c13f07b11d55",
+      "git_blob_sha": "de8b65ea32f97f2b802691d66102f2f99ae8638b"
+    }
+  ],
   "pipeline": "automatic-pinned-source-v1"
 }
