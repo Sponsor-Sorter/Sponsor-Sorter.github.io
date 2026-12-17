@@ -7,15 +7,15 @@
     "sha256": "f08120dd74f62fbb6e0ddae21a6233e6726ab303c7ced2d5b39f00130abf5370"
   },
   "input_integrity_sha256": "d649965b0abf219077ec5f48f18476a01f439957f0347a5782511aae5f985d1a",
-  "release_tag": "games-20261217-cee9bb9cf7",
+  "release_tag": "browser-games-4af8e1608195",
   "overlays": [
     {
       "path": "content/games-catalogue.json",
-      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
       "old_sha256": "1c4eb02b09a7d450da7fc5ce313920eacc1ecf4a9831636df249276f1b6a8aa9",
-      "bytes": 16313,
-      "sha256": "bf397043fa8a4be5b42c6e8243428ea72ec40f6f602f8641fa50efed26e5f057",
-      "git_blob_sha": "0c9f6440cb613692449ee0d0930c8db64bc30ff2"
+      "bytes": 16661,
+      "sha256": "0f0bf862267a95deb63ae743068c11124c86e234ae896e121f952f20bb7577af",
+      "git_blob_sha": "41510793c1a2be4b2240be9c248e00dfbe51ed25"
     },
     {
       "path": "games-assets/drift-and-bloom-qr.svg",
@@ -211,11 +211,11 @@
     },
     {
       "path": "games.html",
-      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
       "old_sha256": "ce9c16ad22006f779d5a3cdc3399468615b0ddf8963757e98fe1891cdb94d9df",
-      "bytes": 28138,
-      "sha256": "36de035ae7cad2a4d783f0d8ed94cae8907858b699738eb489adc78664629539",
-      "git_blob_sha": "cc0462f8cf1f0f9d7a34775be26318a14b0a8729"
+      "bytes": 28457,
+      "sha256": "9123083d4509515d6ac547b59da3a9f9808f877ce26d0a98013aee432c2b114a",
+      "git_blob_sha": "afd71264d48fc55c421881ce9f35bbeb8c354b5b"
     },
     {
       "path": "js/gameGallery.mjs",
@@ -224,6 +224,158 @@
       "bytes": 3496,
       "sha256": "285f1fbda6feadcbc219f698019f80869804249d11b3c37b1477c13f07b11d55",
       "git_blob_sha": "de8b65ea32f97f2b802691d66102f2f99ae8638b"
+    },
+    {
+      "path": "drift-and-bloom/icon.png",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 177668,
+      "sha256": "589c534c87d49420fc43c68fede5212f61f440c295e69808cc03b50108e17678",
+      "git_blob_sha": "e94ba3c17c1e88ac770b5fe69cef828828084d1f"
+    },
+    {
+      "path": "drift-and-bloom/index.html",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 11839904,
+      "sha256": "f81810a2f8bdf8eafbacad82c41c5f5554163a14654c8fe243b5231fd698ebc6",
+      "git_blob_sha": "6c6593b775cdb58d39db38fc388c840f3e1650e8"
+    },
+    {
+      "path": "orchard-twist/assets/apple.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 14980,
+      "sha256": "a385271128c0aa95bf23cc370871052fc1713de5df644fe3ac373b589eb513c9",
+      "git_blob_sha": "a05005d5d231e5a0d2c01fe2340e6dad5d1eab8e"
+    },
+    {
+      "path": "orchard-twist/assets/coin.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 18302,
+      "sha256": "5cedd80da113d5d3ed407fbe4a1b51ad780f7aabee6f8b0306bb58e813de4a2e",
+      "git_blob_sha": "7bcbfe8acc9d7301d4ba46fb3efa71e55d98b4d2"
+    },
+    {
+      "path": "orchard-twist/assets/freeze.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 21806,
+      "sha256": "70687b2a6a4efc1f055a0b4d16feb4a5b2c760a0e65ba6ad75d73fc6eefccf05",
+      "git_blob_sha": "248d44e65ab35fa6a128bb101046a20502d39959"
+    },
+    {
+      "path": "orchard-twist/assets/grapes.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 17764,
+      "sha256": "51ac84fbbd7da5b779608a45101c02976f846102991bb868cdec7ecd08bedb61",
+      "git_blob_sha": "bf4adf7a0ecfe925be8e88b1c0ce4194303237ba"
+    },
+    {
+      "path": "orchard-twist/assets/hint.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 20864,
+      "sha256": "6f9ecb11caa2b1fcd9024b872aa3f18f938633ee9b33eb72cff3c15236f3a145",
+      "git_blob_sha": "9250d8349a59e62ae2764d1bc569f291d928591c"
+    },
+    {
+      "path": "orchard-twist/assets/kiwi.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 22442,
+      "sha256": "5fd474aa3c506ba9d174a70408a93e0a0c41954e482fcc4c5d097a5dfbad63a6",
+      "git_blob_sha": "ce2147850247fe9283b11f05e14e277444c9f7b3"
+    },
+    {
+      "path": "orchard-twist/assets/logo.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 82466,
+      "sha256": "d44ff47cdf1ad9100b80e884c0510156b18daccd36462208c659dc7d5ca770d8",
+      "git_blob_sha": "ba36245f44d101e30e1925dabb9e81a64fbb530b"
+    },
+    {
+      "path": "orchard-twist/assets/map.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 24220,
+      "sha256": "baa834b11d24dc64360b428aee0a75e8eb06b6133adca73a6b6cd3634d125cad",
+      "git_blob_sha": "5056173556e2364f069cd4e71ca4b550cecb50e5"
+    },
+    {
+      "path": "orchard-twist/assets/orange.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 17298,
+      "sha256": "edf3f70f4743724f697c8861f3ee05837b5ad8f4576f7f16b2f55539100ce580",
+      "git_blob_sha": "3761599f82455c51fdf6f52b58fdb2a16cfdc293"
+    },
+    {
+      "path": "orchard-twist/assets/orchard.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 424972,
+      "sha256": "e0cbe95f4dc5dbb8fb522bcb0ee58cb43f4824e6c29797332c47a2ec27ecf14c",
+      "git_blob_sha": "ba8bf690771d7efce26052755b15ca2ebf556af2"
+    },
+    {
+      "path": "orchard-twist/assets/pear.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 13630,
+      "sha256": "c9d4b42ab3388a673ac9c5d2b2719098e78e2e9a07f907d9ec52d01b35f68705",
+      "git_blob_sha": "610da70986aa04a4312e5027dd374bd39ca4b4bc"
+    },
+    {
+      "path": "orchard-twist/assets/shop.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 23270,
+      "sha256": "ce85e5008d70ce08bcaba0b612fc950ddf520a15065f516422b3cf65527aa052",
+      "git_blob_sha": "2790625a4096f585758e6e6170328626a1f73206"
+    },
+    {
+      "path": "orchard-twist/assets/trail.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 424920,
+      "sha256": "c4599de0512f5ce62c6237bb07d26e0cd2d03487b987bfc47546bdcdfd2e946a",
+      "git_blob_sha": "a27d505f78fbf21cb4ce4a283713df28e63fbc26"
+    },
+    {
+      "path": "orchard-twist/assets/trophy.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 24176,
+      "sha256": "35539a8a2eb7fbd10f1a49a92cd235a167edca6ea17ee82e20b8bbc0df23811b",
+      "git_blob_sha": "256176f1cc6890922192a5dddf400d8d04a1ba17"
+    },
+    {
+      "path": "orchard-twist/assets/wand.webp",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 21698,
+      "sha256": "2095e3eae9e1ea144896ee04283b3edb965d77be2ad2857624cef146522ef6e7",
+      "git_blob_sha": "aeedcca57aa1e3bc3933144214dcffcfc9ee299c"
+    },
+    {
+      "path": "orchard-twist/icon.png",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 73238,
+      "sha256": "c5aad1047b041abe2f6e1e3c8280e2a8c91582ba8fa0ff78f24cb621a483fd1e",
+      "git_blob_sha": "41e65650a156902235b86b4e1da7146f68ae2772"
+    },
+    {
+      "path": "orchard-twist/index.html",
+      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "old_sha256": null,
+      "bytes": 3985588,
+      "sha256": "4edbc40af719b750699f20acbf30b8b7e1b8c191f3ea65401c62d7d424fc0b65",
+      "git_blob_sha": "08662ae894cf4bb82960ae8bb050ac970a448876"
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
