@@ -7,7 +7,7 @@
     "sha256": "f08120dd74f62fbb6e0ddae21a6233e6726ab303c7ced2d5b39f00130abf5370"
   },
   "input_integrity_sha256": "d649965b0abf219077ec5f48f18476a01f439957f0347a5782511aae5f985d1a",
-  "release_tag": "frontlines118-catalogue",
+  "release_tag": "ratings129-ae8a98b6bb80",
   "overlays": [
     {
       "path": "content/games-catalogue.json",
@@ -376,6 +376,54 @@
       "bytes": 3985588,
       "sha256": "4edbc40af719b750699f20acbf30b8b7e1b8c191f3ea65401c62d7d424fc0b65",
       "git_blob_sha": "08662ae894cf4bb82960ae8bb050ac970a448876"
+    },
+    {
+      "path": "content/game-reviews-contract.json",
+      "commit": "ae8a98b6bb80953392d79df8c855af97b23eea04",
+      "old_sha256": "09d954c7d9f168da046eca3910f452caf8e2f750c74c603e3e41a8436961847e",
+      "bytes": 4159,
+      "sha256": "c49ece9f0a678a12a708a4c2a49a282f69bb19e53b3d5e85a8df388bc292014f",
+      "git_blob_sha": "89e02eff86def64d4cb4bf82a705be7c4da40fd5"
+    },
+    {
+      "path": "game-reviews.html",
+      "commit": "ae8a98b6bb80953392d79df8c855af97b23eea04",
+      "old_sha256": "3af9f2b19e09f7f40e1661613184400217bc8afa732ae36d630b31c7b2a3cc2c",
+      "bytes": 5342,
+      "sha256": "cdac14481cc90f9b569bef57660dccf57ae1beb3f580b69382d48b03447402b8",
+      "git_blob_sha": "0be358154ba8baf97871b6a42331bc957932fde7"
+    },
+    {
+      "path": "js/gameReviewsCatalogue.mjs",
+      "commit": "ae8a98b6bb80953392d79df8c855af97b23eea04",
+      "old_sha256": "81f762e909a4ae443cfb672c5913d8c923b3951209470ee2116578f3d4c240f4",
+      "bytes": 865,
+      "sha256": "a372407c2117382323e1d73ca0fd48c7a4dcd08b59cc418a12f933b101ea546f",
+      "git_blob_sha": "f44678eae8ebe3ee037aced90047523c3191b977"
+    },
+    {
+      "path": "js/gameReviewsConfig.mjs",
+      "commit": "ae8a98b6bb80953392d79df8c855af97b23eea04",
+      "old_sha256": "cabd0ac6a8d50e38c35173e62cf0a40d50e6be4837f28b6545aad81463eaadd6",
+      "bytes": 1902,
+      "sha256": "d5786fc37148f669ca608b1050833b056488a1dfdac926d49d17a7ea725b9e76",
+      "git_blob_sha": "1a9c840458b6e956219a4e5db1e39e40cf49b2cc"
+    },
+    {
+      "path": "js/gameReviewsCore.mjs",
+      "commit": "ae8a98b6bb80953392d79df8c855af97b23eea04",
+      "old_sha256": "b80864b18bec0fe60ce5254c5c377a7789806be2013707cbb9833c56e426769a",
+      "bytes": 4267,
+      "sha256": "e9ed4b0f1bf8d46aceefa72e202595c882014f448512105b90b53d263f02a2d4",
+      "git_blob_sha": "a1318f552f0f6549018a11f7cc54440a5f463a4b"
+    },
+    {
+      "path": "js/gameReviewsPage.mjs",
+      "commit": "ae8a98b6bb80953392d79df8c855af97b23eea04",
+      "old_sha256": "234b9801349b11a63641430c1c48b7c802183721345ee205d6ab8f95bd9a0d95",
+      "bytes": 9245,
+      "sha256": "fd3d2491abd80f8a9456f1865d95cf7d25c6a2c14f97f647a3fb1bec19e39c9c",
+      "git_blob_sha": "1ad955b999bd729a0cd8a6177a3a8cf373ca043a"
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
