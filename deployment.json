@@ -7,15 +7,15 @@
     "sha256": "f08120dd74f62fbb6e0ddae21a6233e6726ab303c7ced2d5b39f00130abf5370"
   },
   "input_integrity_sha256": "d649965b0abf219077ec5f48f18476a01f439957f0347a5782511aae5f985d1a",
-  "release_tag": "ratings129-ae8a98b6bb80",
+  "release_tag": "social129-ce1f82eaa238",
   "overlays": [
     {
       "path": "content/games-catalogue.json",
-      "commit": "74fdf9d36cff68e2b94a1f39338a3dd7551c2148",
+      "commit": "ce1f82eaa2385d21b8e557709c6bb39a5dfc8d08",
       "old_sha256": "1c4eb02b09a7d450da7fc5ce313920eacc1ecf4a9831636df249276f1b6a8aa9",
-      "bytes": 16761,
-      "sha256": "c1e03daae3055eb9b11d7980ea6c1b7efdfada34753dbecf166c919db81f037a",
-      "git_blob_sha": "1ad2724dec627bfd33d524343dd744dd6b09c20f"
+      "bytes": 16920,
+      "sha256": "738adcad65f687326afb44f4f58b01bd7a297acca2558fb09575ab0850813134",
+      "git_blob_sha": "854ad62767573eaeca8e43dcd670c53ef679d667"
     },
     {
       "path": "games-assets/drift-and-bloom-qr.svg",
@@ -211,11 +211,11 @@
     },
     {
       "path": "games.html",
-      "commit": "74fdf9d36cff68e2b94a1f39338a3dd7551c2148",
+      "commit": "ce1f82eaa2385d21b8e557709c6bb39a5dfc8d08",
       "old_sha256": "ce9c16ad22006f779d5a3cdc3399468615b0ddf8963757e98fe1891cdb94d9df",
-      "bytes": 28557,
-      "sha256": "3e5d2780bc854182862a6c48e658f4f2c7ba9f45346ce15c1e829141218ba36f",
-      "git_blob_sha": "9744c9ac1cdb166ee67b5b6682e465051c449e83"
+      "bytes": 28696,
+      "sha256": "21186ae9241c975f59e9a53806e9afe2aa00a78eb47d6d1acb121c6ff8205949",
+      "git_blob_sha": "dca0520d1bcc78b7697d8160b563cdc0599689d6"
     },
     {
       "path": "js/gameGallery.mjs",
@@ -235,11 +235,11 @@
     },
     {
       "path": "drift-and-bloom/index.html",
-      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "commit": "ce1f82eaa2385d21b8e557709c6bb39a5dfc8d08",
       "old_sha256": null,
-      "bytes": 11839904,
-      "sha256": "f81810a2f8bdf8eafbacad82c41c5f5554163a14654c8fe243b5231fd698ebc6",
-      "git_blob_sha": "6c6593b775cdb58d39db38fc388c840f3e1650e8"
+      "bytes": 11860335,
+      "sha256": "fac21005b62819637f75a4c189ddb70c2117e39318b925e0ca7c694886b85141",
+      "git_blob_sha": "b817f14aee1ac83d5c61acf4707297c714ccbd5e"
     },
     {
       "path": "orchard-twist/assets/apple.webp",
@@ -371,11 +371,11 @@
     },
     {
       "path": "orchard-twist/index.html",
-      "commit": "4af8e16081953380c4a07daf1ef6e3375f79fd35",
+      "commit": "ce1f82eaa2385d21b8e557709c6bb39a5dfc8d08",
       "old_sha256": null,
-      "bytes": 3985588,
-      "sha256": "4edbc40af719b750699f20acbf30b8b7e1b8c191f3ea65401c62d7d424fc0b65",
-      "git_blob_sha": "08662ae894cf4bb82960ae8bb050ac970a448876"
+      "bytes": 4005932,
+      "sha256": "da728d2c40c509fbb737b8e61e5982e40d6506bc9a07929e01abf95c6e38771c",
+      "git_blob_sha": "6732e2b8088253ca68d7bfe62d1ec38ca9fccc81"
     },
     {
       "path": "content/game-reviews-contract.json",
@@ -387,19 +387,19 @@
     },
     {
       "path": "game-reviews.html",
-      "commit": "ae8a98b6bb80953392d79df8c855af97b23eea04",
+      "commit": "ce1f82eaa2385d21b8e557709c6bb39a5dfc8d08",
       "old_sha256": "3af9f2b19e09f7f40e1661613184400217bc8afa732ae36d630b31c7b2a3cc2c",
-      "bytes": 5342,
-      "sha256": "cdac14481cc90f9b569bef57660dccf57ae1beb3f580b69382d48b03447402b8",
-      "git_blob_sha": "0be358154ba8baf97871b6a42331bc957932fde7"
+      "bytes": 5494,
+      "sha256": "9d37a09d306b154fd14429614250a9b763fb26f32d62553d180e74ea53d3561d",
+      "git_blob_sha": "aec7d90fe90c05ba67b5a65fbbcc84717f717109"
     },
     {
       "path": "js/gameReviewsCatalogue.mjs",
-      "commit": "ae8a98b6bb80953392d79df8c855af97b23eea04",
+      "commit": "ce1f82eaa2385d21b8e557709c6bb39a5dfc8d08",
       "old_sha256": "81f762e909a4ae443cfb672c5913d8c923b3951209470ee2116578f3d4c240f4",
-      "bytes": 865,
-      "sha256": "a372407c2117382323e1d73ca0fd48c7a4dcd08b59cc418a12f933b101ea546f",
-      "git_blob_sha": "f44678eae8ebe3ee037aced90047523c3191b977"
+      "bytes": 1257,
+      "sha256": "26321a1d0ac48a01dec12d8ba4f35d4f4ee5bce84d902781db9c1eaabc9349a2",
+      "git_blob_sha": "cff8e397b5ee7de81f24fa9c3a9208a1e7653a66"
     },
     {
       "path": "js/gameReviewsConfig.mjs",
@@ -419,11 +419,11 @@
     },
     {
       "path": "js/gameReviewsPage.mjs",
-      "commit": "ae8a98b6bb80953392d79df8c855af97b23eea04",
+      "commit": "ce1f82eaa2385d21b8e557709c6bb39a5dfc8d08",
       "old_sha256": "234b9801349b11a63641430c1c48b7c802183721345ee205d6ab8f95bd9a0d95",
-      "bytes": 9245,
-      "sha256": "fd3d2491abd80f8a9456f1865d95cf7d25c6a2c14f97f647a3fb1bec19e39c9c",
-      "git_blob_sha": "1ad955b999bd729a0cd8a6177a3a8cf373ca043a"
+      "bytes": 9402,
+      "sha256": "6f4be80d5b1aa1ac214783c4e13105b44956dbcca66c02b14e178940283437c6",
+      "git_blob_sha": "cccdafbb08e4cb024057d9ccb7174a337117eca1"
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
