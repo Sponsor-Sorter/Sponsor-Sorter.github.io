@@ -7,7 +7,7 @@
     "sha256": "f08120dd74f62fbb6e0ddae21a6233e6726ab303c7ced2d5b39f00130abf5370"
   },
   "input_integrity_sha256": "d649965b0abf219077ec5f48f18476a01f439957f0347a5782511aae5f985d1a",
-  "release_tag": "frontlines120-catalogue",
+  "release_tag": "presence132-b08d1d10d917",
   "overlays": [
     {
       "path": "content/games-catalogue.json",
@@ -235,11 +235,11 @@
     },
     {
       "path": "drift-and-bloom/index.html",
-      "commit": "ce1f82eaa2385d21b8e557709c6bb39a5dfc8d08",
+      "commit": "b08d1d10d9175ceb3deb61b34c45f288e1af2912",
       "old_sha256": null,
-      "bytes": 11860335,
-      "sha256": "fac21005b62819637f75a4c189ddb70c2117e39318b925e0ca7c694886b85141",
-      "git_blob_sha": "b817f14aee1ac83d5c61acf4707297c714ccbd5e"
+      "bytes": 11865363,
+      "sha256": "5a84564405d657099c48cdcd964b41ea4b6209c886900dd586505e769da68891",
+      "git_blob_sha": "0ebceb288d20252dc2b4daac175617ce2ddde2b5"
     },
     {
       "path": "orchard-twist/assets/apple.webp",
@@ -371,11 +371,11 @@
     },
     {
       "path": "orchard-twist/index.html",
-      "commit": "ce1f82eaa2385d21b8e557709c6bb39a5dfc8d08",
+      "commit": "b08d1d10d9175ceb3deb61b34c45f288e1af2912",
       "old_sha256": null,
-      "bytes": 4005932,
-      "sha256": "da728d2c40c509fbb737b8e61e5982e40d6506bc9a07929e01abf95c6e38771c",
-      "git_blob_sha": "6732e2b8088253ca68d7bfe62d1ec38ca9fccc81"
+      "bytes": 4011048,
+      "sha256": "bad6b5753bc632934cc9b9b9792c7e0b56f2d6a0040d0de39169beb8c04d121c",
+      "git_blob_sha": "1b599666677978c6420ae5cd43a31a96d1c2b8bd"
     },
     {
       "path": "content/game-reviews-contract.json",
