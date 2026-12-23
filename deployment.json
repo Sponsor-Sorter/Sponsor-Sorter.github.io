@@ -7,7 +7,7 @@
     "sha256": "b10b0cfb5dc1dc3254c208279a14a9ac2d9f6c3c71c70cecd311b02a45d5013b"
   },
   "input_integrity_sha256": "815224d3bf5aa12746f932ac01c868430f85f40db4ff999a04978ee7904219c9",
-  "release_tag": "playbuttons-fb309053a6e0",
+  "release_tag": "armiespresence-05c42b703e3c",
   "overlays": [
     {
       "path": "content/games-catalogue.json",
@@ -500,10 +500,10 @@
     {
       "path": "armies-at-war/index.html",
       "old_sha256": null,
-      "commit": "376390044667755cf683fc8fa276cfccd616c706",
-      "sha256": "03d7ee0c9347d3bfe5f171cc725c675a95d43fdb571f76ee88ef9a8b521c005c",
-      "git_blob_sha": "bf52409bf43f4185bed0819452d7c8ba7c6a3af1",
-      "bytes": 2897
+      "commit": "05c42b703e3c6b2dc43cdc47f943568b712f13e6",
+      "sha256": "ad221094d514a0340dc9d3c731d548fe873cf36fce14a27d371be602f62a3392",
+      "git_blob_sha": "2951036254194ff3e4fe571b93620e13309db47f",
+      "bytes": 3082
     },
     {
       "path": "armies-at-war/index.js",
@@ -548,10 +548,10 @@
     {
       "path": "armies-at-war/launch.mjs",
       "old_sha256": null,
-      "commit": "376390044667755cf683fc8fa276cfccd616c706",
-      "sha256": "3e6551d12a353007536469d46ced4d61ffbd63ea13e07c9ecdd94391c9b01dca",
-      "git_blob_sha": "6d15ab9f1063b480884ab0294eef066657982dba",
-      "bytes": 3555
+      "commit": "05c42b703e3c6b2dc43cdc47f943568b712f13e6",
+      "sha256": "456ac1aad7c3e445d541b79659fbff0b6faebeb1cc55d2bfd7c108c6e90c7a8d",
+      "git_blob_sha": "1a0c1b58f47c1b4f87794ed41f6a8c84327ee8cb",
+      "bytes": 3746
     },
     {
       "path": "armies-at-war/unpack.mjs",
@@ -568,6 +568,14 @@
       "sha256": "0147e65e4b24b92230185cf5ace9b2a10a7a40712f46b21db1f5ca7b0b206073",
       "git_blob_sha": "dddd22d97f9c6dae9a5fcb234c8b8888638a7b21",
       "bytes": 3869
+    },
+    {
+      "path": "armies-at-war/presence.mjs",
+      "old_sha256": null,
+      "commit": "05c42b703e3c6b2dc43cdc47f943568b712f13e6",
+      "sha256": "d4fce5163fa2cf26aa6777ff4d7f25b905eecfc39083a485a70de10d47d59f0f",
+      "git_blob_sha": "4add708fa5feba1d803e89c2a499c9457590907e",
+      "bytes": 2667
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
