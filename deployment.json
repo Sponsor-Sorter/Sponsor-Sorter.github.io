@@ -7,7 +7,7 @@
     "sha256": "b10b0cfb5dc1dc3254c208279a14a9ac2d9f6c3c71c70cecd311b02a45d5013b"
   },
   "input_integrity_sha256": "815224d3bf5aa12746f932ac01c868430f85f40db4ff999a04978ee7904219c9",
-  "release_tag": "webgames-376390044667",
+  "release_tag": "playbuttons-fb309053a6e0",
   "overlays": [
     {
       "path": "content/games-catalogue.json",
@@ -211,11 +211,11 @@
     },
     {
       "path": "games.html",
-      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "commit": "fb309053a6e09d8549baf5238033ee74fd80a919",
       "old_sha256": "ce9c16ad22006f779d5a3cdc3399468615b0ddf8963757e98fe1891cdb94d9df",
-      "bytes": 33548,
-      "sha256": "596d215ce56b3fdcafca0265e9fa59194e164083443a71bb1cc3df48f953b8ef",
-      "git_blob_sha": "0851cdbe24c31bb692191b94fc7391b25e3d6c68"
+      "bytes": 33660,
+      "sha256": "c7d19582ca57edd9bf5e5491047dd86cff943ca8db9438b150b79c39a62f8ad6",
+      "git_blob_sha": "f34aecb7876f1ff480606500094ea1305c8364c8"
     },
     {
       "path": "js/gameGallery.mjs",
@@ -560,6 +560,14 @@
       "sha256": "28826d9d8514b43dec75ba24a455de08015d67a6dfeb42d49f51faa1702c0976",
       "git_blob_sha": "3f4370fa59808b1ffee3d058bd72d5c94b337c88",
       "bytes": 2213
+    },
+    {
+      "path": "js/gamePlayAvailability.mjs",
+      "old_sha256": null,
+      "commit": "fb309053a6e09d8549baf5238033ee74fd80a919",
+      "sha256": "0147e65e4b24b92230185cf5ace9b2a10a7a40712f46b21db1f5ca7b0b206073",
+      "git_blob_sha": "dddd22d97f9c6dae9a5fcb234c8b8888638a7b21",
+      "bytes": 3869
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
