@@ -2,20 +2,20 @@
   "site": "root",
   "input": {
     "kind": "release",
-    "tag": "baseline-1c4",
-    "bytes": 33832960,
-    "sha256": "f08120dd74f62fbb6e0ddae21a6233e6726ab303c7ced2d5b39f00130abf5370"
+    "tag": "browser-43-b10b0cfb5dc1dc",
+    "bytes": 888852480,
+    "sha256": "b10b0cfb5dc1dc3254c208279a14a9ac2d9f6c3c71c70cecd311b02a45d5013b"
   },
-  "input_integrity_sha256": "d649965b0abf219077ec5f48f18476a01f439957f0347a5782511aae5f985d1a",
-  "release_tag": "frontlines121-catalogue",
+  "input_integrity_sha256": "815224d3bf5aa12746f932ac01c868430f85f40db4ff999a04978ee7904219c9",
+  "release_tag": "webgames-376390044667",
   "overlays": [
     {
       "path": "content/games-catalogue.json",
-      "commit": "80be97be3a1651d4cae7a5aadc462feecaa1dc73",
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
       "old_sha256": "1c4eb02b09a7d450da7fc5ce313920eacc1ecf4a9831636df249276f1b6a8aa9",
-      "bytes": 17104,
-      "sha256": "f9f8f42ad8a31098bd1ccab75015d360a53667e9f2f2cc3e90655a467a2d9c85",
-      "git_blob_sha": "8ec795e737aa7d0a233644fa48a82fcc9b15ab31"
+      "bytes": 18782,
+      "sha256": "d20c6e02afd99b447bdd5e3fa49ba8977fdef7fc5a3e6929d4dd54b9b60c2a37",
+      "git_blob_sha": "e42371c32d537fd57036a6f1c82f9686f64fe2f0"
     },
     {
       "path": "games-assets/drift-and-bloom-qr.svg",
@@ -203,19 +203,19 @@
     },
     {
       "path": "games-catalogue.css",
-      "commit": "cee9bb9cf7df43a8147162a2efa0c002330b2108",
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
       "old_sha256": "027167aa6cc6ebe75e8cc50d9d53ec0d4f2b15306be1855971913b80e88b2896",
-      "bytes": 8079,
-      "sha256": "6f290fc6b51ba14caa19b5159bf4a86137b4b0d72548ecb3bcaafff16bdd8e21",
-      "git_blob_sha": "0ce5d366780b466ecb407342b5f8eba5ed607d70"
+      "bytes": 10395,
+      "sha256": "5e97841910f0882737cbbc1241b44dcda4386ca1863f8f3f66d2d41095becd10",
+      "git_blob_sha": "4672cf3a68abd50d61429a4eb4b44844e78d5638"
     },
     {
       "path": "games.html",
-      "commit": "80be97be3a1651d4cae7a5aadc462feecaa1dc73",
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
       "old_sha256": "ce9c16ad22006f779d5a3cdc3399468615b0ddf8963757e98fe1891cdb94d9df",
-      "bytes": 28880,
-      "sha256": "a224cc9f6974491ccfa415f161bc5a7b02a48577da12cf57e1ae7b2a13844203",
-      "git_blob_sha": "b99f91038c279ad3f906aa310411ab1cf2a6c794"
+      "bytes": 33548,
+      "sha256": "596d215ce56b3fdcafca0265e9fa59194e164083443a71bb1cc3df48f953b8ef",
+      "git_blob_sha": "0851cdbe24c31bb692191b94fc7391b25e3d6c68"
     },
     {
       "path": "js/gameGallery.mjs",
@@ -424,6 +424,142 @@
       "bytes": 9402,
       "sha256": "6f4be80d5b1aa1ac214783c4e13105b44956dbcca66c02b14e178940283437c6",
       "git_blob_sha": "cccdafbb08e4cb024057d9ccb7174a337117eca1"
+    },
+    {
+      "path": "games-assets/BargainBarge-v0.4.4.apk",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "0563832b0a27a7dd3636653271ea1ddfd190437903570bbac2e70d7176423c27",
+      "git_blob_sha": "363756f30d2558c22f8ef3fc219a408389e53c9a",
+      "bytes": 1885395
+    },
+    {
+      "path": "games-assets/armies-at-war-qr.svg",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "5f56a222acb2a8dbe70c5f51fe6b9728f2cd6c5dbc4062cd2206f04169d06db5",
+      "git_blob_sha": "88102eba766755dc6125f80d615273d5ba2a439b",
+      "bytes": 7859
+    },
+    {
+      "path": "games-assets/screens/armies-at-war.png",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "edc499c7d7e8eaebb49dd0cd83711fc4b22531b8c5d43f3edd393dd65e42ac88",
+      "git_blob_sha": "579a167ea721a50ee9d0bee1c954f4069d593040",
+      "bytes": 374866
+    },
+    {
+      "path": "games-assets/screens/hollow-crown.png",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "95f9092ea1cb4a3ade4eb3b42eb8861fd5a6b2b3569b4d6021138ed34e29fa57",
+      "git_blob_sha": "c1744f5c7b8593455ad997fa51d525a399910781",
+      "bytes": 350401
+    },
+    {
+      "path": "games-assets/screens/armies-at-war-1.jpg",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "f92da0b2654dee8411adfb2f76de3035b654c2ebc239e7a175000855a4484396",
+      "git_blob_sha": "c7f72a1a9c2f5ea6b0c21c7727259c3192ce8c0f",
+      "bytes": 144338
+    },
+    {
+      "path": "games-assets/screens/armies-at-war-2.jpg",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "42e1898339e91c0c0ad200dfca6b6522ea169e080f6f9706426edc2955b61101",
+      "git_blob_sha": "78d17286dde4d70a5c48bb36d8b215b655d14bda",
+      "bytes": 362916
+    },
+    {
+      "path": "games-assets/screens/armies-at-war-3.jpg",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "77981a5834f27621d8c58f073c2dc0d75375430a39134ad2e50b2f5f764bdcfe",
+      "git_blob_sha": "3549cb6e924adca15aacbae42dfe327e02d92afb",
+      "bytes": 390222
+    },
+    {
+      "path": "games-assets/screens/armies-at-war-4.jpg",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "a86332ee77a312276866ea275a5d87f65fa10b5164b414eaf5e82d98b077e35f",
+      "git_blob_sha": "318c77fdd2cc4116de076d7dcdd1743516543f46",
+      "bytes": 225328
+    },
+    {
+      "path": "armies-at-war/army.json",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "a4bcdeb6344597abae5a5a2ffec68c17010630892e81fbe399961b637d9cbc89",
+      "git_blob_sha": "9fe027bc999a077ddb8543cbf492428c99bc4507",
+      "bytes": 7638
+    },
+    {
+      "path": "armies-at-war/index.html",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "03d7ee0c9347d3bfe5f171cc725c675a95d43fdb571f76ee88ef9a8b521c005c",
+      "git_blob_sha": "bf52409bf43f4185bed0819452d7c8ba7c6a3af1",
+      "bytes": 2897
+    },
+    {
+      "path": "armies-at-war/index.js",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "1bddd980c6f043c0fbe913f68294fd08c525d8362bed1bfc9eb07d85c817cf4e",
+      "git_blob_sha": "af15fef99ebaf6be672af816c8bf838f961196f5",
+      "bytes": 279843
+    },
+    {
+      "path": "armies-at-war/index.audio.position.worklet.js",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
+      "git_blob_sha": "4e512c1e3c99c63cc69b0345b7bb250679e0d313",
+      "bytes": 2973
+    },
+    {
+      "path": "armies-at-war/index.audio.worklet.js",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+      "git_blob_sha": "3b94cab85cb937fa27056d17648cdbb73e44bdbd",
+      "bytes": 7298
+    },
+    {
+      "path": "armies-at-war/landing.jpg",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "f92da0b2654dee8411adfb2f76de3035b654c2ebc239e7a175000855a4484396",
+      "git_blob_sha": "c7f72a1a9c2f5ea6b0c21c7727259c3192ce8c0f",
+      "bytes": 144338
+    },
+    {
+      "path": "armies-at-war/crest.png",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "edc499c7d7e8eaebb49dd0cd83711fc4b22531b8c5d43f3edd393dd65e42ac88",
+      "git_blob_sha": "579a167ea721a50ee9d0bee1c954f4069d593040",
+      "bytes": 374866
+    },
+    {
+      "path": "armies-at-war/launch.mjs",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "3e6551d12a353007536469d46ced4d61ffbd63ea13e07c9ecdd94391c9b01dca",
+      "git_blob_sha": "6d15ab9f1063b480884ab0294eef066657982dba",
+      "bytes": 3555
+    },
+    {
+      "path": "armies-at-war/unpack.mjs",
+      "old_sha256": null,
+      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "sha256": "28826d9d8514b43dec75ba24a455de08015d67a6dfeb42d49f51faa1702c0976",
+      "git_blob_sha": "3f4370fa59808b1ffee3d058bd72d5c94b337c88",
+      "bytes": 2213
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
