@@ -1,21 +1,21 @@
 {
   "site": "root",
   "input": {
+    "bytes": 888913920,
     "kind": "release",
-    "tag": "browser-43-b10b0cfb5dc1dc",
-    "bytes": 888852480,
-    "sha256": "b10b0cfb5dc1dc3254c208279a14a9ac2d9f6c3c71c70cecd311b02a45d5013b"
+    "sha256": "90544278f261d585289d584c563d54d3c63a12b1764c236b84e6766d953f1c62",
+    "tag": "armies43-90544278f261d5"
   },
-  "input_integrity_sha256": "815224d3bf5aa12746f932ac01c868430f85f40db4ff999a04978ee7904219c9",
-  "release_tag": "armiespresence-05c42b703e3c",
+  "input_integrity_sha256": "312ad69206783c87b51db520f1d76857ae7230afc0212f85327d552ad3999d22",
+  "release_tag": "armies43-launch-b5e4edfeb9d9",
   "overlays": [
     {
       "path": "content/games-catalogue.json",
-      "commit": "376390044667755cf683fc8fa276cfccd616c706",
+      "commit": "b5e4edfeb9d937c4766fab091c316c7cc663e5ce",
       "old_sha256": "1c4eb02b09a7d450da7fc5ce313920eacc1ecf4a9831636df249276f1b6a8aa9",
-      "bytes": 18782,
-      "sha256": "d20c6e02afd99b447bdd5e3fa49ba8977fdef7fc5a3e6929d4dd54b9b60c2a37",
-      "git_blob_sha": "e42371c32d537fd57036a6f1c82f9686f64fe2f0"
+      "bytes": 19152,
+      "sha256": "98937f7cabea948c0cd78731800bd28da6238fffd4552c46fd794db5564e1a4a",
+      "git_blob_sha": "00b73deca5de168de2ba7b53a0495d976faaa2a9"
     },
     {
       "path": "games-assets/drift-and-bloom-qr.svg",
@@ -211,11 +211,11 @@
     },
     {
       "path": "games.html",
-      "commit": "fb309053a6e09d8549baf5238033ee74fd80a919",
+      "commit": "b5e4edfeb9d937c4766fab091c316c7cc663e5ce",
       "old_sha256": "ce9c16ad22006f779d5a3cdc3399468615b0ddf8963757e98fe1891cdb94d9df",
-      "bytes": 33660,
-      "sha256": "c7d19582ca57edd9bf5e5491047dd86cff943ca8db9438b150b79c39a62f8ad6",
-      "git_blob_sha": "f34aecb7876f1ff480606500094ea1305c8364c8"
+      "bytes": 33926,
+      "sha256": "afcef6832396f8354694c434ff0469d602e4dc7f2ce8087ea65ae1ff539c3171",
+      "git_blob_sha": "8827f6eecdc890c6f8b167160440e418c761949b"
     },
     {
       "path": "js/gameGallery.mjs",
@@ -492,9 +492,9 @@
     {
       "path": "armies-at-war/army.json",
       "old_sha256": null,
-      "commit": "376390044667755cf683fc8fa276cfccd616c706",
-      "sha256": "a4bcdeb6344597abae5a5a2ffec68c17010630892e81fbe399961b637d9cbc89",
-      "git_blob_sha": "9fe027bc999a077ddb8543cbf492428c99bc4507",
+      "commit": "b5e4edfeb9d937c4766fab091c316c7cc663e5ce",
+      "sha256": "4cc0ed96726e215e08a55611cab95abd82a259fc02d0a5196f7fce6db2b794be",
+      "git_blob_sha": "4ae2f5b6b0da704a19270039601f758de1dcc9cd",
       "bytes": 7638
     },
     {
