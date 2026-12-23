@@ -1,0 +1,59 @@
+name: Public Google Play listings
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/play-listings.yml', 'play_listings.py', 'test_play_listings.py']
+permissions:
+  contents: read
+concurrency:
+  group: fairplay-public-listings
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      armies: ${{ steps.listings.outputs.armies }}
+      hollow: ${{ steps.listings.outputs.hollow }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Load current availability
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: google-play-availability
+          path: published
+          persist-credentials: false
+      - name: Verify listing filters and public reachability
+        run: |
+          python3 -m unittest -v test_play_listings.py
+          if [ "$GITHUB_EVENT_NAME" != schedule ]; then
+            python3 -c "from play_listings import released; assert released('com.sponsorsorter.orchardtwist','Orchard Twist')"
+          fi
+      - name: Check each pending listing
+        id: listings
+        run: |
+          cp published/availability.json .
+          python3 play_listings.py check
+  publish:
+    needs: check
+    if: needs.check.outputs.armies == 'true' || needs.check.outputs.hollow == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Publish confirmed IDs to the separate availability branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARMIES_READY: ${{ needs.check.outputs.armies }}
+          HOLLOW_READY: ${{ needs.check.outputs.hollow }}
+        run: python3 play_listings.py publish
