@@ -7,7 +7,7 @@
     "tag": "armies43-90544278f261d5"
   },
   "input_integrity_sha256": "312ad69206783c87b51db520f1d76857ae7230afc0212f85327d552ad3999d22",
-  "release_tag": "armies43-launch-b5e4edfeb9d9",
+  "release_tag": "orchard-names-d2773f9bb234",
   "overlays": [
     {
       "path": "content/games-catalogue.json",
@@ -371,11 +371,11 @@
     },
     {
       "path": "orchard-twist/index.html",
-      "commit": "b08d1d10d9175ceb3deb61b34c45f288e1af2912",
+      "commit": "d2773f9bb234cc6a014b4b102355e70a511235a4",
       "old_sha256": null,
-      "bytes": 4011048,
-      "sha256": "bad6b5753bc632934cc9b9b9792c7e0b56f2d6a0040d0de39169beb8c04d121c",
-      "git_blob_sha": "1b599666677978c6420ae5cd43a31a96d1c2b8bd"
+      "bytes": 4014974,
+      "sha256": "a919f5808491461a190522b2ad4fcad791a0deddcb5176efcb532724a8b2199c",
+      "git_blob_sha": "07e5d0096593183fc0945825021446336b2da00b"
     },
     {
       "path": "content/game-reviews-contract.json",
