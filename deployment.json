@@ -7,15 +7,15 @@
     "tag": "armies43-90544278f261d5"
   },
   "input_integrity_sha256": "312ad69206783c87b51db520f1d76857ae7230afc0212f85327d552ad3999d22",
-  "release_tag": "frontlines125-catalogue",
+  "release_tag": "frontlines128-catalogue",
   "overlays": [
     {
       "path": "content/games-catalogue.json",
-      "commit": "1336c47bf66b002c233b0e88c78397ab27e6d865",
+      "commit": "3de32619375d82e1cde2e876997e2bffcf611b1e",
       "old_sha256": "1c4eb02b09a7d450da7fc5ce313920eacc1ecf4a9831636df249276f1b6a8aa9",
       "bytes": 19152,
-      "sha256": "c90a962d5726c7b7a1563406dc40a0564db32e1a4bab6e14c97f226a0340cd01",
-      "git_blob_sha": "a1e8fd3c48c2a3d2a99506adea5a10d96ac1e8bf"
+      "sha256": "8332e36a849769a49d5ef6b12369e7b76f332b742a35a372e5f492f70562bcdf",
+      "git_blob_sha": "8a55f3db20ea3ace9ec753a52d4ad6cf1bee370d"
     },
     {
       "path": "games-assets/drift-and-bloom-qr.svg",
@@ -211,11 +211,11 @@
     },
     {
       "path": "games.html",
-      "commit": "1336c47bf66b002c233b0e88c78397ab27e6d865",
+      "commit": "3de32619375d82e1cde2e876997e2bffcf611b1e",
       "old_sha256": "ce9c16ad22006f779d5a3cdc3399468615b0ddf8963757e98fe1891cdb94d9df",
       "bytes": 33926,
-      "sha256": "044e0a82e2a424a29da9f42139d0c9542e6bc47a93df240e3110f4b065185ec0",
-      "git_blob_sha": "26d77c9be99b98d50c61c33f1d35569e856df833"
+      "sha256": "d35dc37b3929b07e3db66254e4b4b461c5dcbe928bb0d78cc78f01032f47a1d6",
+      "git_blob_sha": "a30cd48322f26bcc26bb1a25e9a36032311c92c1"
     },
     {
       "path": "js/gameGallery.mjs",
